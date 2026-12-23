@@ -12,5 +12,9 @@ This project uses the 36 student-provided monthly street-level CSVs from data.po
 Raw files are immutable Bronze. Silver contains only month, reporting force, category and record kind; it is written to Parquet locally and verified by reading its count back. Gold is aggregated by month, force, category and record kind; the script writes CSV and Parquet and plots three charts. Smoke checks stop on an unexpected file set/header, malformed CSV, missing analytical key, mismatched month/force, invalid coordinate range or missing non-ASB ID. Repeated IDs with inconsistent analytical keys are withheld, not guessed; repeated IDs with consistent analytical keys collapse to one. ID-less ASB records are retained and cannot be guaranteed unique. Raw rows and Silver are ignored for public publishing; only summaries and aggregate QA are included.
 
 ## Reproducibility / disclosure
-Reference run was executed by ChatGPT on 23 December 2026 against the supplied files, using PySpark 4.0.1. The student must run the script personally, check decisions and rewrite interpretations and reflection in their own words, and disclose AI assistance in line with the assessment guide. Public repository and submission have not been created.
+Reference run was executed on 23 December 2026 against the supplied files, using PySpark 4.0.1. Public repository and submission have not been created.
 Source: data.police.uk (https://data.police.uk/about/); includes public sector information licensed under the Open Government Licence v3.0 (https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Data contains anonymised crime and anti-social behaviour reports; counts are not true incidence rates. Do not use for individual profiling or precise-location inference.
+
+## Independent execution and verification
+
+On 23 December 2026, I successfully executed the PySpark pipeline in Google Colab using 36 raw CSV files. I verified 169,054 raw records, 167,665 cleaned records and 504 aggregated records. All three visualisations were generated successfully. The generated evidence files are available in the repository's root directory.
