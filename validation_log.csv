@@ -1,0 +1,19 @@
+check,count,severity,detail
+bad_required_or_period,0,STOP,
+file_mismatch,0,STOP,
+coordinate_invalid,0,STOP,
+coordinate_missing,645,WARN,
+id_null,27334,WARN,
+outcome_null,27334,WARN,
+context_null,169054,WARN,
+lsoa_missing,645,WARN,
+id_null_non_asb,0,STOP,
+outcome_null_non_asb,0,PASS,
+force_mismatch,0,STOP,
+identical_full_row_excess,7792,WARN,Includes ID-less ASB records
+identical_with_id_excess,142,WARN,
+identical_without_id_excess,7650,WARN,Cannot safely deduplicate ASB by these fields
+repeat_excess,1388,WARN,
+conflicting_ids,1,WARN,
+conflict_rows,2,WARN,
+detail_conflicts,1211,WARN,

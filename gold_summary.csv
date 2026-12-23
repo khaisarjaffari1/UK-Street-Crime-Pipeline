@@ -1,0 +1,505 @@
+month,force,category,record_kind,records
+2025-11,City of London Police,Anti-social behaviour,ASB record,8
+2025-11,City of London Police,Bicycle theft,identified crime,29
+2025-11,City of London Police,Burglary,identified crime,41
+2025-11,City of London Police,Criminal damage and arson,identified crime,26
+2025-11,City of London Police,Drugs,identified crime,33
+2025-11,City of London Police,Other crime,identified crime,13
+2025-11,City of London Police,Other theft,identified crime,190
+2025-11,City of London Police,Possession of weapons,identified crime,3
+2025-11,City of London Police,Public order,identified crime,59
+2025-11,City of London Police,Robbery,identified crime,25
+2025-11,City of London Police,Shoplifting,identified crime,104
+2025-11,City of London Police,Theft from the person,identified crime,58
+2025-11,City of London Police,Vehicle crime,identified crime,5
+2025-11,City of London Police,Violence and sexual offences,identified crime,139
+2025-11,Cleveland Police,Anti-social behaviour,ASB record,1185
+2025-11,Cleveland Police,Bicycle theft,identified crime,32
+2025-11,Cleveland Police,Burglary,identified crime,273
+2025-11,Cleveland Police,Criminal damage and arson,identified crime,784
+2025-11,Cleveland Police,Drugs,identified crime,271
+2025-11,Cleveland Police,Other crime,identified crime,264
+2025-11,Cleveland Police,Other theft,identified crime,347
+2025-11,Cleveland Police,Possession of weapons,identified crime,60
+2025-11,Cleveland Police,Public order,identified crime,449
+2025-11,Cleveland Police,Robbery,identified crime,120
+2025-11,Cleveland Police,Shoplifting,identified crime,900
+2025-11,Cleveland Police,Theft from the person,identified crime,30
+2025-11,Cleveland Police,Vehicle crime,identified crime,304
+2025-11,Cleveland Police,Violence and sexual offences,identified crime,2352
+2025-11,North Wales Police,Anti-social behaviour,ASB record,906
+2025-11,North Wales Police,Bicycle theft,identified crime,25
+2025-11,North Wales Police,Burglary,identified crime,125
+2025-11,North Wales Police,Criminal damage and arson,identified crime,398
+2025-11,North Wales Police,Drugs,identified crime,173
+2025-11,North Wales Police,Other crime,identified crime,111
+2025-11,North Wales Police,Other theft,identified crime,288
+2025-11,North Wales Police,Possession of weapons,identified crime,41
+2025-11,North Wales Police,Public order,identified crime,349
+2025-11,North Wales Police,Robbery,identified crime,17
+2025-11,North Wales Police,Shoplifting,identified crime,485
+2025-11,North Wales Police,Theft from the person,identified crime,6
+2025-11,North Wales Police,Vehicle crime,identified crime,102
+2025-11,North Wales Police,Violence and sexual offences,identified crime,2131
+2025-12,City of London Police,Anti-social behaviour,ASB record,5
+2025-12,City of London Police,Bicycle theft,identified crime,23
+2025-12,City of London Police,Burglary,identified crime,49
+2025-12,City of London Police,Criminal damage and arson,identified crime,26
+2025-12,City of London Police,Drugs,identified crime,43
+2025-12,City of London Police,Other crime,identified crime,6
+2025-12,City of London Police,Other theft,identified crime,153
+2025-12,City of London Police,Possession of weapons,identified crime,3
+2025-12,City of London Police,Public order,identified crime,55
+2025-12,City of London Police,Robbery,identified crime,29
+2025-12,City of London Police,Shoplifting,identified crime,124
+2025-12,City of London Police,Theft from the person,identified crime,99
+2025-12,City of London Police,Vehicle crime,identified crime,7
+2025-12,City of London Police,Violence and sexual offences,identified crime,188
+2025-12,Cleveland Police,Anti-social behaviour,ASB record,964
+2025-12,Cleveland Police,Bicycle theft,identified crime,24
+2025-12,Cleveland Police,Burglary,identified crime,279
+2025-12,Cleveland Police,Criminal damage and arson,identified crime,692
+2025-12,Cleveland Police,Drugs,identified crime,266
+2025-12,Cleveland Police,Other crime,identified crime,252
+2025-12,Cleveland Police,Other theft,identified crime,287
+2025-12,Cleveland Police,Possession of weapons,identified crime,66
+2025-12,Cleveland Police,Public order,identified crime,441
+2025-12,Cleveland Police,Robbery,identified crime,127
+2025-12,Cleveland Police,Shoplifting,identified crime,860
+2025-12,Cleveland Police,Theft from the person,identified crime,16
+2025-12,Cleveland Police,Vehicle crime,identified crime,291
+2025-12,Cleveland Police,Violence and sexual offences,identified crime,2389
+2025-12,North Wales Police,Anti-social behaviour,ASB record,815
+2025-12,North Wales Police,Bicycle theft,identified crime,24
+2025-12,North Wales Police,Burglary,identified crime,137
+2025-12,North Wales Police,Criminal damage and arson,identified crime,366
+2025-12,North Wales Police,Drugs,identified crime,155
+2025-12,North Wales Police,Other crime,identified crime,75
+2025-12,North Wales Police,Other theft,identified crime,279
+2025-12,North Wales Police,Possession of weapons,identified crime,38
+2025-12,North Wales Police,Public order,identified crime,280
+2025-12,North Wales Police,Robbery,identified crime,20
+2025-12,North Wales Police,Shoplifting,identified crime,431
+2025-12,North Wales Police,Theft from the person,identified crime,8
+2025-12,North Wales Police,Vehicle crime,identified crime,110
+2025-12,North Wales Police,Violence and sexual offences,identified crime,1884
+2026-01,City of London Police,Anti-social behaviour,ASB record,9
+2026-01,City of London Police,Bicycle theft,identified crime,16
+2026-01,City of London Police,Burglary,identified crime,35
+2026-01,City of London Police,Criminal damage and arson,identified crime,19
+2026-01,City of London Police,Drugs,identified crime,70
+2026-01,City of London Police,Other crime,identified crime,6
+2026-01,City of London Police,Other theft,identified crime,175
+2026-01,City of London Police,Possession of weapons,identified crime,8
+2026-01,City of London Police,Public order,identified crime,51
+2026-01,City of London Police,Robbery,identified crime,19
+2026-01,City of London Police,Shoplifting,identified crime,125
+2026-01,City of London Police,Theft from the person,identified crime,60
+2026-01,City of London Police,Vehicle crime,identified crime,12
+2026-01,City of London Police,Violence and sexual offences,identified crime,105
+2026-01,Cleveland Police,Anti-social behaviour,ASB record,1086
+2026-01,Cleveland Police,Bicycle theft,identified crime,22
+2026-01,Cleveland Police,Burglary,identified crime,254
+2026-01,Cleveland Police,Criminal damage and arson,identified crime,633
+2026-01,Cleveland Police,Drugs,identified crime,265
+2026-01,Cleveland Police,Other crime,identified crime,237
+2026-01,Cleveland Police,Other theft,identified crime,327
+2026-01,Cleveland Police,Possession of weapons,identified crime,70
+2026-01,Cleveland Police,Public order,identified crime,457
+2026-01,Cleveland Police,Robbery,identified crime,114
+2026-01,Cleveland Police,Shoplifting,identified crime,898
+2026-01,Cleveland Police,Theft from the person,identified crime,23
+2026-01,Cleveland Police,Vehicle crime,identified crime,289
+2026-01,Cleveland Police,Violence and sexual offences,identified crime,2611
+2026-01,North Wales Police,Anti-social behaviour,ASB record,919
+2026-01,North Wales Police,Bicycle theft,identified crime,24
+2026-01,North Wales Police,Burglary,identified crime,105
+2026-01,North Wales Police,Criminal damage and arson,identified crime,372
+2026-01,North Wales Police,Drugs,identified crime,120
+2026-01,North Wales Police,Other crime,identified crime,101
+2026-01,North Wales Police,Other theft,identified crime,271
+2026-01,North Wales Police,Possession of weapons,identified crime,38
+2026-01,North Wales Police,Public order,identified crime,316
+2026-01,North Wales Police,Robbery,identified crime,19
+2026-01,North Wales Police,Shoplifting,identified crime,505
+2026-01,North Wales Police,Theft from the person,identified crime,7
+2026-01,North Wales Police,Vehicle crime,identified crime,105
+2026-01,North Wales Police,Violence and sexual offences,identified crime,2007
+2026-02,City of London Police,Anti-social behaviour,ASB record,9
+2026-02,City of London Police,Bicycle theft,identified crime,18
+2026-02,City of London Police,Burglary,identified crime,23
+2026-02,City of London Police,Criminal damage and arson,identified crime,20
+2026-02,City of London Police,Drugs,identified crime,84
+2026-02,City of London Police,Other crime,identified crime,4
+2026-02,City of London Police,Other theft,identified crime,145
+2026-02,City of London Police,Possession of weapons,identified crime,3
+2026-02,City of London Police,Public order,identified crime,52
+2026-02,City of London Police,Robbery,identified crime,14
+2026-02,City of London Police,Shoplifting,identified crime,99
+2026-02,City of London Police,Theft from the person,identified crime,98
+2026-02,City of London Police,Vehicle crime,identified crime,12
+2026-02,City of London Police,Violence and sexual offences,identified crime,107
+2026-02,Cleveland Police,Anti-social behaviour,ASB record,1135
+2026-02,Cleveland Police,Bicycle theft,identified crime,29
+2026-02,Cleveland Police,Burglary,identified crime,297
+2026-02,Cleveland Police,Criminal damage and arson,identified crime,752
+2026-02,Cleveland Police,Drugs,identified crime,225
+2026-02,Cleveland Police,Other crime,identified crime,226
+2026-02,Cleveland Police,Other theft,identified crime,339
+2026-02,Cleveland Police,Possession of weapons,identified crime,71
+2026-02,Cleveland Police,Public order,identified crime,500
+2026-02,Cleveland Police,Robbery,identified crime,118
+2026-02,Cleveland Police,Shoplifting,identified crime,803
+2026-02,Cleveland Police,Theft from the person,identified crime,14
+2026-02,Cleveland Police,Vehicle crime,identified crime,274
+2026-02,Cleveland Police,Violence and sexual offences,identified crime,2438
+2026-02,North Wales Police,Anti-social behaviour,ASB record,957
+2026-02,North Wales Police,Bicycle theft,identified crime,19
+2026-02,North Wales Police,Burglary,identified crime,128
+2026-02,North Wales Police,Criminal damage and arson,identified crime,376
+2026-02,North Wales Police,Drugs,identified crime,135
+2026-02,North Wales Police,Other crime,identified crime,84
+2026-02,North Wales Police,Other theft,identified crime,231
+2026-02,North Wales Police,Possession of weapons,identified crime,37
+2026-02,North Wales Police,Public order,identified crime,307
+2026-02,North Wales Police,Robbery,identified crime,11
+2026-02,North Wales Police,Shoplifting,identified crime,411
+2026-02,North Wales Police,Theft from the person,identified crime,10
+2026-02,North Wales Police,Vehicle crime,identified crime,113
+2026-02,North Wales Police,Violence and sexual offences,identified crime,1963
+2026-03,City of London Police,Anti-social behaviour,ASB record,25
+2026-03,City of London Police,Bicycle theft,identified crime,25
+2026-03,City of London Police,Burglary,identified crime,43
+2026-03,City of London Police,Criminal damage and arson,identified crime,27
+2026-03,City of London Police,Drugs,identified crime,43
+2026-03,City of London Police,Other crime,identified crime,7
+2026-03,City of London Police,Other theft,identified crime,171
+2026-03,City of London Police,Possession of weapons,identified crime,3
+2026-03,City of London Police,Public order,identified crime,64
+2026-03,City of London Police,Robbery,identified crime,20
+2026-03,City of London Police,Shoplifting,identified crime,108
+2026-03,City of London Police,Theft from the person,identified crime,89
+2026-03,City of London Police,Vehicle crime,identified crime,12
+2026-03,City of London Police,Violence and sexual offences,identified crime,106
+2026-03,Cleveland Police,Anti-social behaviour,ASB record,1190
+2026-03,Cleveland Police,Bicycle theft,identified crime,48
+2026-03,Cleveland Police,Burglary,identified crime,307
+2026-03,Cleveland Police,Criminal damage and arson,identified crime,814
+2026-03,Cleveland Police,Drugs,identified crime,268
+2026-03,Cleveland Police,Other crime,identified crime,247
+2026-03,Cleveland Police,Other theft,identified crime,350
+2026-03,Cleveland Police,Possession of weapons,identified crime,76
+2026-03,Cleveland Police,Public order,identified crime,558
+2026-03,Cleveland Police,Robbery,identified crime,140
+2026-03,Cleveland Police,Shoplifting,identified crime,1031
+2026-03,Cleveland Police,Theft from the person,identified crime,29
+2026-03,Cleveland Police,Vehicle crime,identified crime,289
+2026-03,Cleveland Police,Violence and sexual offences,identified crime,2612
+2026-03,North Wales Police,Anti-social behaviour,ASB record,1178
+2026-03,North Wales Police,Bicycle theft,identified crime,16
+2026-03,North Wales Police,Burglary,identified crime,136
+2026-03,North Wales Police,Criminal damage and arson,identified crime,398
+2026-03,North Wales Police,Drugs,identified crime,114
+2026-03,North Wales Police,Other crime,identified crime,114
+2026-03,North Wales Police,Other theft,identified crime,300
+2026-03,North Wales Police,Possession of weapons,identified crime,43
+2026-03,North Wales Police,Public order,identified crime,347
+2026-03,North Wales Police,Robbery,identified crime,17
+2026-03,North Wales Police,Shoplifting,identified crime,471
+2026-03,North Wales Police,Theft from the person,identified crime,13
+2026-03,North Wales Police,Vehicle crime,identified crime,104
+2026-03,North Wales Police,Violence and sexual offences,identified crime,2090
+2026-04,City of London Police,Anti-social behaviour,ASB record,25
+2026-04,City of London Police,Bicycle theft,identified crime,20
+2026-04,City of London Police,Burglary,identified crime,36
+2026-04,City of London Police,Criminal damage and arson,identified crime,30
+2026-04,City of London Police,Drugs,identified crime,25
+2026-04,City of London Police,Other crime,identified crime,8
+2026-04,City of London Police,Other theft,identified crime,185
+2026-04,City of London Police,Possession of weapons,identified crime,5
+2026-04,City of London Police,Public order,identified crime,48
+2026-04,City of London Police,Robbery,identified crime,13
+2026-04,City of London Police,Shoplifting,identified crime,116
+2026-04,City of London Police,Theft from the person,identified crime,97
+2026-04,City of London Police,Vehicle crime,identified crime,18
+2026-04,City of London Police,Violence and sexual offences,identified crime,109
+2026-04,Cleveland Police,Anti-social behaviour,ASB record,1220
+2026-04,Cleveland Police,Bicycle theft,identified crime,33
+2026-04,Cleveland Police,Burglary,identified crime,288
+2026-04,Cleveland Police,Criminal damage and arson,identified crime,790
+2026-04,Cleveland Police,Drugs,identified crime,195
+2026-04,Cleveland Police,Other crime,identified crime,201
+2026-04,Cleveland Police,Other theft,identified crime,310
+2026-04,Cleveland Police,Possession of weapons,identified crime,59
+2026-04,Cleveland Police,Public order,identified crime,504
+2026-04,Cleveland Police,Robbery,identified crime,135
+2026-04,Cleveland Police,Shoplifting,identified crime,1072
+2026-04,Cleveland Police,Theft from the person,identified crime,19
+2026-04,Cleveland Police,Vehicle crime,identified crime,308
+2026-04,Cleveland Police,Violence and sexual offences,identified crime,2578
+2026-04,North Wales Police,Anti-social behaviour,ASB record,1238
+2026-04,North Wales Police,Bicycle theft,identified crime,20
+2026-04,North Wales Police,Burglary,identified crime,138
+2026-04,North Wales Police,Criminal damage and arson,identified crime,497
+2026-04,North Wales Police,Drugs,identified crime,119
+2026-04,North Wales Police,Other crime,identified crime,110
+2026-04,North Wales Police,Other theft,identified crime,288
+2026-04,North Wales Police,Possession of weapons,identified crime,56
+2026-04,North Wales Police,Public order,identified crime,372
+2026-04,North Wales Police,Robbery,identified crime,24
+2026-04,North Wales Police,Shoplifting,identified crime,425
+2026-04,North Wales Police,Theft from the person,identified crime,8
+2026-04,North Wales Police,Vehicle crime,identified crime,84
+2026-04,North Wales Police,Violence and sexual offences,identified crime,2215
+2026-05,City of London Police,Anti-social behaviour,ASB record,18
+2026-05,City of London Police,Bicycle theft,identified crime,32
+2026-05,City of London Police,Burglary,identified crime,27
+2026-05,City of London Police,Criminal damage and arson,identified crime,24
+2026-05,City of London Police,Drugs,identified crime,21
+2026-05,City of London Police,Other crime,identified crime,10
+2026-05,City of London Police,Other theft,identified crime,149
+2026-05,City of London Police,Possession of weapons,identified crime,3
+2026-05,City of London Police,Public order,identified crime,57
+2026-05,City of London Police,Robbery,identified crime,24
+2026-05,City of London Police,Shoplifting,identified crime,117
+2026-05,City of London Police,Theft from the person,identified crime,114
+2026-05,City of London Police,Vehicle crime,identified crime,17
+2026-05,City of London Police,Violence and sexual offences,identified crime,124
+2026-05,Cleveland Police,Anti-social behaviour,ASB record,1175
+2026-05,Cleveland Police,Bicycle theft,identified crime,41
+2026-05,Cleveland Police,Burglary,identified crime,365
+2026-05,Cleveland Police,Criminal damage and arson,identified crime,858
+2026-05,Cleveland Police,Drugs,identified crime,251
+2026-05,Cleveland Police,Other crime,identified crime,220
+2026-05,Cleveland Police,Other theft,identified crime,346
+2026-05,Cleveland Police,Possession of weapons,identified crime,67
+2026-05,Cleveland Police,Public order,identified crime,572
+2026-05,Cleveland Police,Robbery,identified crime,145
+2026-05,Cleveland Police,Shoplifting,identified crime,1226
+2026-05,Cleveland Police,Theft from the person,identified crime,30
+2026-05,Cleveland Police,Vehicle crime,identified crime,367
+2026-05,Cleveland Police,Violence and sexual offences,identified crime,2561
+2026-05,North Wales Police,Anti-social behaviour,ASB record,1267
+2026-05,North Wales Police,Bicycle theft,identified crime,23
+2026-05,North Wales Police,Burglary,identified crime,151
+2026-05,North Wales Police,Criminal damage and arson,identified crime,540
+2026-05,North Wales Police,Drugs,identified crime,130
+2026-05,North Wales Police,Other crime,identified crime,106
+2026-05,North Wales Police,Other theft,identified crime,320
+2026-05,North Wales Police,Possession of weapons,identified crime,56
+2026-05,North Wales Police,Public order,identified crime,432
+2026-05,North Wales Police,Robbery,identified crime,12
+2026-05,North Wales Police,Shoplifting,identified crime,414
+2026-05,North Wales Police,Theft from the person,identified crime,9
+2026-05,North Wales Police,Vehicle crime,identified crime,101
+2026-05,North Wales Police,Violence and sexual offences,identified crime,2517
+2026-06,City of London Police,Anti-social behaviour,ASB record,23
+2026-06,City of London Police,Bicycle theft,identified crime,41
+2026-06,City of London Police,Burglary,identified crime,17
+2026-06,City of London Police,Criminal damage and arson,identified crime,27
+2026-06,City of London Police,Drugs,identified crime,30
+2026-06,City of London Police,Other crime,identified crime,10
+2026-06,City of London Police,Other theft,identified crime,170
+2026-06,City of London Police,Possession of weapons,identified crime,5
+2026-06,City of London Police,Public order,identified crime,48
+2026-06,City of London Police,Robbery,identified crime,31
+2026-06,City of London Police,Shoplifting,identified crime,134
+2026-06,City of London Police,Theft from the person,identified crime,107
+2026-06,City of London Police,Vehicle crime,identified crime,13
+2026-06,City of London Police,Violence and sexual offences,identified crime,124
+2026-06,Cleveland Police,Anti-social behaviour,ASB record,1012
+2026-06,Cleveland Police,Bicycle theft,identified crime,37
+2026-06,Cleveland Police,Burglary,identified crime,341
+2026-06,Cleveland Police,Criminal damage and arson,identified crime,778
+2026-06,Cleveland Police,Drugs,identified crime,213
+2026-06,Cleveland Police,Other crime,identified crime,226
+2026-06,Cleveland Police,Other theft,identified crime,375
+2026-06,Cleveland Police,Possession of weapons,identified crime,76
+2026-06,Cleveland Police,Public order,identified crime,631
+2026-06,Cleveland Police,Robbery,identified crime,159
+2026-06,Cleveland Police,Shoplifting,identified crime,1294
+2026-06,Cleveland Police,Theft from the person,identified crime,28
+2026-06,Cleveland Police,Vehicle crime,identified crime,327
+2026-06,Cleveland Police,Violence and sexual offences,identified crime,2762
+2026-06,North Wales Police,Anti-social behaviour,ASB record,1126
+2026-06,North Wales Police,Bicycle theft,identified crime,37
+2026-06,North Wales Police,Burglary,identified crime,140
+2026-06,North Wales Police,Criminal damage and arson,identified crime,475
+2026-06,North Wales Police,Drugs,identified crime,117
+2026-06,North Wales Police,Other crime,identified crime,99
+2026-06,North Wales Police,Other theft,identified crime,369
+2026-06,North Wales Police,Possession of weapons,identified crime,48
+2026-06,North Wales Police,Public order,identified crime,380
+2026-06,North Wales Police,Robbery,identified crime,10
+2026-06,North Wales Police,Shoplifting,identified crime,451
+2026-06,North Wales Police,Theft from the person,identified crime,9
+2026-06,North Wales Police,Vehicle crime,identified crime,75
+2026-06,North Wales Police,Violence and sexual offences,identified crime,2041
+2026-07,City of London Police,Anti-social behaviour,ASB record,7
+2026-07,City of London Police,Bicycle theft,identified crime,48
+2026-07,City of London Police,Burglary,identified crime,33
+2026-07,City of London Police,Criminal damage and arson,identified crime,36
+2026-07,City of London Police,Drugs,identified crime,36
+2026-07,City of London Police,Other crime,identified crime,4
+2026-07,City of London Police,Other theft,identified crime,140
+2026-07,City of London Police,Possession of weapons,identified crime,7
+2026-07,City of London Police,Public order,identified crime,54
+2026-07,City of London Police,Robbery,identified crime,27
+2026-07,City of London Police,Shoplifting,identified crime,92
+2026-07,City of London Police,Theft from the person,identified crime,96
+2026-07,City of London Police,Vehicle crime,identified crime,20
+2026-07,City of London Police,Violence and sexual offences,identified crime,136
+2026-07,Cleveland Police,Anti-social behaviour,ASB record,1154
+2026-07,Cleveland Police,Bicycle theft,identified crime,49
+2026-07,Cleveland Police,Burglary,identified crime,386
+2026-07,Cleveland Police,Criminal damage and arson,identified crime,820
+2026-07,Cleveland Police,Drugs,identified crime,220
+2026-07,Cleveland Police,Other crime,identified crime,214
+2026-07,Cleveland Police,Other theft,identified crime,388
+2026-07,Cleveland Police,Possession of weapons,identified crime,97
+2026-07,Cleveland Police,Public order,identified crime,663
+2026-07,Cleveland Police,Robbery,identified crime,197
+2026-07,Cleveland Police,Shoplifting,identified crime,1378
+2026-07,Cleveland Police,Theft from the person,identified crime,29
+2026-07,Cleveland Police,Vehicle crime,identified crime,300
+2026-07,Cleveland Police,Violence and sexual offences,identified crime,2835
+2026-07,North Wales Police,Anti-social behaviour,ASB record,1549
+2026-07,North Wales Police,Bicycle theft,identified crime,21
+2026-07,North Wales Police,Burglary,identified crime,124
+2026-07,North Wales Police,Criminal damage and arson,identified crime,450
+2026-07,North Wales Police,Drugs,identified crime,117
+2026-07,North Wales Police,Other crime,identified crime,87
+2026-07,North Wales Police,Other theft,identified crime,279
+2026-07,North Wales Police,Possession of weapons,identified crime,47
+2026-07,North Wales Police,Public order,identified crime,372
+2026-07,North Wales Police,Robbery,identified crime,12
+2026-07,North Wales Police,Shoplifting,identified crime,371
+2026-07,North Wales Police,Theft from the person,identified crime,5
+2026-07,North Wales Police,Vehicle crime,identified crime,68
+2026-07,North Wales Police,Violence and sexual offences,identified crime,2083
+2026-08,City of London Police,Anti-social behaviour,ASB record,8
+2026-08,City of London Police,Bicycle theft,identified crime,43
+2026-08,City of London Police,Burglary,identified crime,55
+2026-08,City of London Police,Criminal damage and arson,identified crime,14
+2026-08,City of London Police,Drugs,identified crime,23
+2026-08,City of London Police,Other crime,identified crime,7
+2026-08,City of London Police,Other theft,identified crime,191
+2026-08,City of London Police,Possession of weapons,identified crime,4
+2026-08,City of London Police,Public order,identified crime,60
+2026-08,City of London Police,Robbery,identified crime,30
+2026-08,City of London Police,Shoplifting,identified crime,99
+2026-08,City of London Police,Theft from the person,identified crime,133
+2026-08,City of London Police,Vehicle crime,identified crime,8
+2026-08,City of London Police,Violence and sexual offences,identified crime,118
+2026-08,Cleveland Police,Anti-social behaviour,ASB record,1167
+2026-08,Cleveland Police,Bicycle theft,identified crime,41
+2026-08,Cleveland Police,Burglary,identified crime,345
+2026-08,Cleveland Police,Criminal damage and arson,identified crime,841
+2026-08,Cleveland Police,Drugs,identified crime,220
+2026-08,Cleveland Police,Other crime,identified crime,189
+2026-08,Cleveland Police,Other theft,identified crime,370
+2026-08,Cleveland Police,Possession of weapons,identified crime,83
+2026-08,Cleveland Police,Public order,identified crime,630
+2026-08,Cleveland Police,Robbery,identified crime,176
+2026-08,Cleveland Police,Shoplifting,identified crime,1437
+2026-08,Cleveland Police,Theft from the person,identified crime,30
+2026-08,Cleveland Police,Vehicle crime,identified crime,398
+2026-08,Cleveland Police,Violence and sexual offences,identified crime,2665
+2026-08,North Wales Police,Anti-social behaviour,ASB record,1327
+2026-08,North Wales Police,Bicycle theft,identified crime,13
+2026-08,North Wales Police,Burglary,identified crime,138
+2026-08,North Wales Police,Criminal damage and arson,identified crime,540
+2026-08,North Wales Police,Drugs,identified crime,127
+2026-08,North Wales Police,Other crime,identified crime,128
+2026-08,North Wales Police,Other theft,identified crime,359
+2026-08,North Wales Police,Possession of weapons,identified crime,29
+2026-08,North Wales Police,Public order,identified crime,438
+2026-08,North Wales Police,Robbery,identified crime,25
+2026-08,North Wales Police,Shoplifting,identified crime,453
+2026-08,North Wales Police,Theft from the person,identified crime,11
+2026-08,North Wales Police,Vehicle crime,identified crime,116
+2026-08,North Wales Police,Violence and sexual offences,identified crime,2315
+2026-09,City of London Police,Anti-social behaviour,ASB record,29
+2026-09,City of London Police,Bicycle theft,identified crime,16
+2026-09,City of London Police,Burglary,identified crime,30
+2026-09,City of London Police,Criminal damage and arson,identified crime,15
+2026-09,City of London Police,Drugs,identified crime,36
+2026-09,City of London Police,Other crime,identified crime,1
+2026-09,City of London Police,Other theft,identified crime,191
+2026-09,City of London Police,Possession of weapons,identified crime,3
+2026-09,City of London Police,Public order,identified crime,45
+2026-09,City of London Police,Robbery,identified crime,22
+2026-09,City of London Police,Shoplifting,identified crime,116
+2026-09,City of London Police,Theft from the person,identified crime,99
+2026-09,City of London Police,Vehicle crime,identified crime,14
+2026-09,City of London Police,Violence and sexual offences,identified crime,104
+2026-09,Cleveland Police,Anti-social behaviour,ASB record,1058
+2026-09,Cleveland Police,Bicycle theft,identified crime,32
+2026-09,Cleveland Police,Burglary,identified crime,315
+2026-09,Cleveland Police,Criminal damage and arson,identified crime,660
+2026-09,Cleveland Police,Drugs,identified crime,259
+2026-09,Cleveland Police,Other crime,identified crime,166
+2026-09,Cleveland Police,Other theft,identified crime,347
+2026-09,Cleveland Police,Possession of weapons,identified crime,77
+2026-09,Cleveland Police,Public order,identified crime,563
+2026-09,Cleveland Police,Robbery,identified crime,147
+2026-09,Cleveland Police,Shoplifting,identified crime,1308
+2026-09,Cleveland Police,Theft from the person,identified crime,28
+2026-09,Cleveland Police,Vehicle crime,identified crime,408
+2026-09,Cleveland Police,Violence and sexual offences,identified crime,2357
+2026-09,North Wales Police,Anti-social behaviour,ASB record,1129
+2026-09,North Wales Police,Bicycle theft,identified crime,17
+2026-09,North Wales Police,Burglary,identified crime,126
+2026-09,North Wales Police,Criminal damage and arson,identified crime,429
+2026-09,North Wales Police,Drugs,identified crime,156
+2026-09,North Wales Police,Other crime,identified crime,121
+2026-09,North Wales Police,Other theft,identified crime,286
+2026-09,North Wales Police,Possession of weapons,identified crime,46
+2026-09,North Wales Police,Public order,identified crime,420
+2026-09,North Wales Police,Robbery,identified crime,16
+2026-09,North Wales Police,Shoplifting,identified crime,390
+2026-09,North Wales Police,Theft from the person,identified crime,9
+2026-09,North Wales Police,Vehicle crime,identified crime,95
+2026-09,North Wales Police,Violence and sexual offences,identified crime,2233
+2026-10,City of London Police,Anti-social behaviour,ASB record,43
+2026-10,City of London Police,Bicycle theft,identified crime,24
+2026-10,City of London Police,Burglary,identified crime,37
+2026-10,City of London Police,Criminal damage and arson,identified crime,26
+2026-10,City of London Police,Drugs,identified crime,25
+2026-10,City of London Police,Other crime,identified crime,6
+2026-10,City of London Police,Other theft,identified crime,197
+2026-10,City of London Police,Possession of weapons,identified crime,3
+2026-10,City of London Police,Public order,identified crime,50
+2026-10,City of London Police,Robbery,identified crime,29
+2026-10,City of London Police,Shoplifting,identified crime,146
+2026-10,City of London Police,Theft from the person,identified crime,86
+2026-10,City of London Police,Vehicle crime,identified crime,15
+2026-10,City of London Police,Violence and sexual offences,identified crime,139
+2026-10,Cleveland Police,Anti-social behaviour,ASB record,1220
+2026-10,Cleveland Police,Bicycle theft,identified crime,44
+2026-10,Cleveland Police,Burglary,identified crime,358
+2026-10,Cleveland Police,Criminal damage and arson,identified crime,801
+2026-10,Cleveland Police,Drugs,identified crime,287
+2026-10,Cleveland Police,Other crime,identified crime,195
+2026-10,Cleveland Police,Other theft,identified crime,375
+2026-10,Cleveland Police,Possession of weapons,identified crime,83
+2026-10,Cleveland Police,Public order,identified crime,617
+2026-10,Cleveland Police,Robbery,identified crime,162
+2026-10,Cleveland Police,Shoplifting,identified crime,1088
+2026-10,Cleveland Police,Theft from the person,identified crime,30
+2026-10,Cleveland Police,Vehicle crime,identified crime,366
+2026-10,Cleveland Police,Violence and sexual offences,identified crime,2473
+2026-10,North Wales Police,Anti-social behaviour,ASB record,1148
+2026-10,North Wales Police,Bicycle theft,identified crime,26
+2026-10,North Wales Police,Burglary,identified crime,120
+2026-10,North Wales Police,Criminal damage and arson,identified crime,407
+2026-10,North Wales Police,Drugs,identified crime,124
+2026-10,North Wales Police,Other crime,identified crime,125
+2026-10,North Wales Police,Other theft,identified crime,315
+2026-10,North Wales Police,Possession of weapons,identified crime,52
+2026-10,North Wales Police,Public order,identified crime,382
+2026-10,North Wales Police,Robbery,identified crime,18
+2026-10,North Wales Police,Shoplifting,identified crime,503
+2026-10,North Wales Police,Theft from the person,identified crime,10
+2026-10,North Wales Police,Vehicle crime,identified crime,98
+2026-10,North Wales Police,Violence and sexual offences,identified crime,2256

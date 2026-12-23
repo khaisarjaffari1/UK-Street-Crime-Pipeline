@@ -1,0 +1,7 @@
+stage,rows_in,rows_out,elapsed_seconds,note
+01 inventory and schema,169054,169054,1.769,"36 files, exact month-force coverage"
+02 ingest,169054,169054,31.123,spark 4.0.1
+03 validate,169054,169054,27.684,Missing IDs expected for ASB; check repeated IDs and keys
+04 clean,169054,167665,1.866,1387 excess copies collapsed; 2 conflicting rows excluded
+05 transform and store,167665,504,5.128,Silver Parquet round-trip verified; Gold counts sum to Silver
+06 analyse and visualise,504,504,0.985,3 figures produced; aggregation reconciled

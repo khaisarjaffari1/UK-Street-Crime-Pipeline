@@ -1,0 +1,9 @@
+raw/
+data/
+*-street.csv
+outputs/silver_private/
+outputs/silver_private.parquet
+.venv/
+__pycache__/
+*.docx
+.env

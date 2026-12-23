@@ -1,0 +1,7 @@
+issue,affected_rows,decision
+"Repeated ID with consistent month, force and category",1387,Collapse to one analytical record per ID; do not choose conflicting location/outcome.
+ID with contradictory analytical key,2,Exclude every row for that ID from analytical output; report for source investigation.
+ID-less anti-social behaviour,27334,Retain as published records; identical fields are not proof of duplicate incidents.
+Missing coordinates or LSOA,645,Retain eligible records in non-location analysis; no imputation.
+Empty context,169054,Drop column from analytical schema; no record deletion.
+Missing outcomes,27334,No outcome-based inference; field omitted from analytical schema.
